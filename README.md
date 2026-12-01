@@ -4,7 +4,6 @@ Interactive Business Intelligence dashboard built with **Streamlit + Plotly** (B
 
 🔗 **Live app:** 🔗 **Live app:** https://bidm-bi-app-jj8hhhe8p24xh9h8vxfn6p.streamlit.app   <!-- replace after deploying -->
 
-![Dashboard screenshot](screenshot.png)   <!-- add a screenshot of your running app -->
 
 ## Features
 - 4 sidebar filters (date, branch, category, channel) = OLAP slice & dice, with empty-state handling
