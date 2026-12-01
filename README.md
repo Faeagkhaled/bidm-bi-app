@@ -2,7 +2,7 @@
 
 Interactive Business Intelligence dashboard built with **Streamlit + Plotly** (BIDM – Assignment 3).
 
-🔗 **Live app:** https://YOUR-APP-NAME.streamlit.app   <!-- replace after deploying -->
+🔗 **Live app:** 🔗 **Live app:** https://bidm-bi-app-jj8hhhe8p24xh9h8vxfn6p.streamlit.app   <!-- replace after deploying -->
 
 ![Dashboard screenshot](screenshot.png)   <!-- add a screenshot of your running app -->
 
